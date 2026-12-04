@@ -8,7 +8,10 @@ Thema = "Meshtastic"
 Termin = "2026-11-09 19:00"
 Ort = "Freiraum (Platzgasse 18)"
 Vortragende = "Christoph"
-Archiv = []
+Archiv = [
+  ["Slides", "https://liebender.dev/_/3da9b24b31fd4cf731f862e07ae51c44/Meshtastic.odp", "16265731"],
+  ["Slides", "https://liebender.dev/_/3da9b24b31fd4cf731f862e07ae51c44/Meshtastic.pdf", "3738308"]
+]
 +++
 
 {{< chaosseminar >}}
